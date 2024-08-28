@@ -1,3 +1,150 @@
 # Use Case 
-## Use Case Diagram
-![csp-use-case drawio](https://github.com/user-attachments/assets/38b0a2f8-0085-4455-8e27-0e703d28e435)
+### Use Case ID : B2D_001
+- Use case name : Business Browsing 
+- Actor : Investor
+- Main Scenario :Investor can browse through businesses.
+- Basic Flow
+    1. Investor navigate to search page.
+    2. System displays the search page.
+    3. Investor search and filter the businesses.
+    4. System displays matched businesses.
+- Alternative Scenario : No matched businesses.
+- Alternative Flow
+    1. Investor navigate to search page.
+    2. System displays the search page.
+    3. Investor search and filter the businesses.
+    1. System displays no business matched.
+
+***
+
+### Use Case ID : B2D_002
+- Use case name : View Business Details 
+- Actor : Investor
+- Main Scenario : Investor can view the details of a business.
+- Basic Flow
+    1. Investor views the businesses.
+    2. Investor selects a business.
+    3. System displays the details of the selected business.
+
+*** 
+
+### Use Case ID : B2D_003
+- Use case name : Invest in a business
+- Actor : Investor
+- Main Scenario : Investor can invest in a business.
+- Basic Flow
+    1. Investor navigates to a business page.
+    2. System displays the business page.
+    3. Investor decides to invest in that business.
+    4. System displays the form for payment and uploading payment confirmation documents.
+    5. Investor pays and uploads the payment confirmation documents.
+    6. Admin retrieves the payment confirmation documents.
+    7. Admin checks and approves the investment.
+    8. System records the investment transaction in the database.
+- Alternative Scenario : Admin rejects the investment. 
+- Alternative Flow
+    1. Investor navigates to a business page.
+    2. System displays the business page.
+    3. Investor decides to invest in that business.
+    4. System displays the form for payment and uploading payment confirmation documents.
+    5. Investor pays and uploads the payment confirmation documents.
+    6. Admin retrieves the payment confirmation documents.
+    7. Admin checks and rejects the investment.
+    8. System notifies the investor about the rejected investment transaction.
+- Preconditions
+    1. Investor is already authenticated and on the business detail page.
+    2. Admin is already authenticated and on the admin dashboard.
+- Postconditions
+    1. The investment transaction is recorded in the database.
+    2. The investment is shown in the investor's portfolio.
+
+*** 
+
+### Use Case ID : B2D_004
+- Use case name : View Portfolio
+- Actor : Investor
+- Main Scenario : Investor can view their investment portfolio.
+- Basic Flow
+    1. Investor navigate to the portfolio page.
+    2. System displays the portfolio page with list of current investment including details.
+    3. Investor click on a specific investment to view more detailed information.
+    4. System displays detailed information page.
+- Alternative Scenario : No current investment.
+- Alternative Flow
+    1. Investor navigate to the portfolio page.
+    2. System displays no current investment
+
+***
+
+### Use Case ID : B2D_005
+- Use case name : Manage Profile
+- Actor : Investor
+- Main Scenario : The investor can edit their own profile.
+- Basic Flow
+    1. Investor navigate to the profile page.
+    2. Investor select to edit profile.
+    3. System displays edit profile page.
+    4. Investor select save.
+    5. System save investor details and displays profile page.
+- Alternative Scenario : The investor decided to cancel their edit.
+- Alternative Flow
+    1. Investor navigate to the profile page.
+    2. Investor select to edit profile.
+    3. System displays edit profile page.
+    4. Investor select return.
+    5. System displays profile page.
+
+***
+
+### Use Case ID : B2D_006
+- Use case name : Create Business Detail
+- Actor : Business Owner
+- Main Scenario : Business Owner create a business detail.
+- Basic Flow
+    1. Business Owner navigate to create business detail page.
+    2. System displays a create business detail page and form to enter comprehensive business information.
+    3. Business Owner fills out the form and uploads any document or image.
+    4. Business Owner submits the complete business detail.
+    5. System publishes the business details on the platform.
+    6. System notifies business owner about the successful publication.
+- Alternative Scenario : Business Owner submit incomplete or incorrect detail.
+- Alternative Flow
+    1. Business Owner navigate to create business detail page.
+    2. System displays a create business detail page and form to enter comprehensive business information.
+    3. Business Owner fills out incomplete or incorrect information.
+    4. System notifies business owner about the issues that need correction
+
+***
+
+### Use Case ID : B2D_007
+- Use case name : Track Funding Progress.
+- Actor : Business Owner
+- Main Scenario : The business owner can track their funding progress.
+- Basic Flow
+    1. Business owner navigates to their funding dashboard.
+    2. System displays the details of funding, including, investor names, investment amount, etc.
+    3. Business Owner click on a specific investment to view more detailed information.
+    4. System displays detailed information page.
+- Alternative Scenario : No current investor.
+- Alternative Flow
+    1. Business owner navigates to their funding dashboard.
+    2. System displays the progress with no investor.
+
+***
+
+### Use Case ID : B2D_008
+- Use case name : Manage Sign-up Request Approval.
+- Actor : Admin
+- Main Scenario : Admin approves signup request
+- Basic Flow
+    1. Admin navigate to admin dashboard page.
+    2. System display admin dashboard page and list of pending request.
+    3. Admin review pending request.
+    4. Admin check the document and background information.
+    5. Admin approves or rejects signup requests.
+- Alternative Scenario : No pending request.
+- Alternative Flow
+    1. Admin navigate to admin dashboard page.
+    2. System display no pending request.
+
+***
