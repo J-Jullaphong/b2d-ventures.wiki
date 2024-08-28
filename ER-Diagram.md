@@ -1,4 +1,4 @@
-## ER Diagram
+# ER Diagram
 <img width="798" alt="ER-Diagram" src="https://github.com/user-attachments/assets/7708494b-6e91-40c4-bbf9-a8e50927b010">
 
 ## Explanation
