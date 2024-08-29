@@ -14,5 +14,3 @@ B2D Ventures is a web-based application designed to connect investors with promi
 * [[Architecture]]
 * [[Development Plan]]
 * [[Retrospectives]]
-
-## Iteration Plans
