@@ -16,12 +16,13 @@ Attendees: Jullaphong, Pichayanon, Kanisorn
 Attendees: Jullaphong, Pichayanon, Kanisorn
 
 ### What went right?
-
+-
 
 ### What went wrong?
-
+-
 
 ### What to improve?
+-
 
 #
 
@@ -29,11 +30,13 @@ Attendees: Jullaphong, Pichayanon, Kanisorn
 Attendees: Jullaphong, Pichayanon, Kanisorn
 
 ### What went right?
-
+-
 
 ### What went wrong?
+-
 
 ### What to improve?
+-
 
 #
 
@@ -41,8 +44,10 @@ Attendees: Jullaphong, Pichayanon, Kanisorn
 Attendees: Jullaphong, Pichayanon, Kanisorn
 
 ### What went right?
-
+-
 
 ### What went wrong?
+-
 
 ### What to improve?
+-
