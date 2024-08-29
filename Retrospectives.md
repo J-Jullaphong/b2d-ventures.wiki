@@ -6,7 +6,8 @@ Attendees: Jullaphong, Pichayanon, Kanisorn
 - Team Work: We did a nice job working together as a team. The workflow was smooth.
 
 ### What went wrong?
-- 
+- Time Management: The registration form took longer than what we expected.
+- Minor bugs: We faced some minor bugs during the development. 
 
 ### What to improve?
 - 
