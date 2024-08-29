@@ -2,7 +2,8 @@
 Attendees: Jullaphong, Pichayanon, Kanisorn
 
 ### What went right?
-- 
+- Communication: We had a great communication between the members.
+- Team Work: We did a nice job working together as a team. The workflow was smooth.
 
 ### What went wrong?
 - 
