@@ -6,41 +6,31 @@ We take 4 iteration ( 2 weeks per iteration ) to finish the project.
 * Set up the Wiki structure
 * Add initial documentation
 * Design Class Diagram
-  * Define classes and their attributes 
-  * Map relation between classes
 * Design Sitemap
 * Design Investment Process
+* Identify key for Admin pages, Investor pages and Company pages
 * Design Admin-related Pages
-  * Identify key Admin pages
-  * Design for Admin pages
 * Design Investor-related Pages
-  * Identify key Investor pages
-  * Design for Investor pages
 * Design Company-related Pages
-  * Identify key Company pages
-  * Design for Company pages
 * Implement UI related to Admin
 * Implement UI related to Investor
 * Implement UI related to Company
 * Integrate Frontend with Mock data
-  * Create mock data
-  * Integrate mock data into Frontend
-
-
-
-
-
-## Iteration 2
 * Design Database Schema
-* Create Database and Establish Connection with the Application
 * Implement Django Models based on Schema
 * Implement Investor Registration page
   * Implement Investor Registration Form
 * Implement Company Registration page
   * Implement Company Registration Form
+
+
+
+
+## Iteration 2
+* Create Database and Establish Connection with the Application
 * Implement Registration Approval page
-  * Implement backend logic for Registration Approval
-  * Connect Registration Approval UI with Backend
+  * Implement backend logic for Fundraising Approval
+  * Connect Fundraising Approval UI with Backend
 * Implement Company Browsing page
   * Implement backend logic for Company Browsing
   * Connect Company Browsing UI with Backend
