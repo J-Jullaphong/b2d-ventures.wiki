@@ -1,0 +1,45 @@
+## Iteration 1 ( 3 Sep 2024 )
+Attendees: Jullaphong, Pichayanon, Kanisorn
+
+### What went right?
+
+### What went wrong?
+
+### What to improve?
+
+# 
+
+## Iteration 2 ( 17 Sep 2024 )
+Attendees: Jullaphong, Pichayanon, Kanisorn
+
+### What went right?
+
+
+### What went wrong?
+
+
+### What to improve?
+
+#
+
+## Iteration 3 ( 1 Oct 2024 )
+Attendees: Jullaphong, Pichayanon, Kanisorn
+
+### What went right?
+
+
+### What went wrong?
+
+### What to improve?
+
+#
+
+## Iteration 4 ( 15 Oct 2024 )
+Attendees: Jullaphong, Pichayanon, Kanisorn
+
+### What went right?
+
+
+### What went wrong?
+
+### What to improve?
