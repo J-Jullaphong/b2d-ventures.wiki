@@ -93,7 +93,7 @@
 ***
 
 ### Use Case ID : B2D_005
-- Use case name : Manage Profile
+- Use case name : Update Profile
 - Actor : Investor
 - Main Scenario : The investor can edit their own profile.
 - Basic Flow
@@ -149,7 +149,7 @@
 ***
 
 ### Use Case ID : B2D_008
-- Use case name : Manage Sign-up Request Approval.
+- Use case name : Admin approve Sign-up Request.
 - Actor : Admin
 - Main Scenario : Admin approves signup request
 - Basic Flow
