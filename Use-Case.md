@@ -45,24 +45,28 @@
 - Actor : Investor
 - Main Scenario : Investor can invest in a business.
 - Basic Flow
-    1. Investor navigates to a business page.
-    2. System displays the business page.
-    3. Investor decides to invest in that business.
-    4. System displays the form for payment and uploading payment confirmation documents.
-    5. Investor pays and uploads the payment confirmation documents.
-    6. Admin retrieves the payment confirmation documents.
-    7. Admin checks and approves the investment.
-    8. System records the investment transaction in the database.
+    1. Investor review the detailed business they are interested in.
+    2. Investor decides to invest in that business.
+    3. System displays the investment form and QR code.
+    4. Investor enters the desired investment amount.
+    5. Investor makes the payment using the QR code.
+    6. Investor uploads the payment confirmation.
+    7. System acknowledges the submission.
+    8. Admin retrieves the payment confirmation documents.
+    9. Admin checks and approves the investment.
+   10. System records the investment transaction in the database.
 - Alternative Scenario : Admin rejects the investment. 
 - Alternative Flow
-    1. Investor navigates to a business page.
-    2. System displays the business page.
-    3. Investor decides to invest in that business.
-    4. System displays the form for payment and uploading payment confirmation documents.
-    5. Investor pays and uploads the payment confirmation documents.
-    6. Admin retrieves the payment confirmation documents.
-    7. Admin checks and rejects the investment.
-    8. System notifies the investor about the rejected investment transaction.
+    1. Investor review the detailed business they are interested in.
+    2. Investor decides to invest in that business.
+    3. System displays the investment form and QR code.
+    4. Investor enters the desired investment amount.
+    5. Investor makes the payment using the QR code.
+    6. Investor uploads the payment confirmation.
+    7. System acknowledges the submission.
+    8. Admin retrieves the payment confirmation documents.
+    9. Admin checks and rejects the investment.
+   10. System notifies the investor about the rejected investment transaction.
 - Preconditions
     1. Investor is already authenticated and on the business detail page.
     2. Admin is already authenticated and on the admin dashboard.
