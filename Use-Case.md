@@ -26,10 +26,18 @@
 - Actor : Investor
 - Main Scenario : Investor can view the details of a business.
 - Basic Flow
-    1. Investor views the businesses.
-    2. Investor selects a business.
-    3. System displays the details of the selected business.
-
+    1. Investor browses the list of businesses.
+    2. Investor select a business they are interest in.
+    3. System fetches detailed information about the selected business.
+    4. System displays  detailed information of the selected business.
+    5. Investor review the business details.
+- Alternative Scenario : Unavailable detailed information of the business.
+- Alternative Flow
+    1. Investor browses the list of businesses.
+    2. Investor select a business they are interest in.
+    3. System fail to fetches detailed information about the selected business.
+    4. System display an error message.
+    
 *** 
 
 ### Use Case ID : B2D_003
