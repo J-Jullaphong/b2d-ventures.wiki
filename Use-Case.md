@@ -82,13 +82,13 @@
 - Main Scenario : Investor can view their investment portfolio.
 - Basic Flow
     1. Investor navigate to the portfolio page.
-    2. System displays the portfolio page with list of current investment including details.
-    3. Investor click on a specific investment to view more detailed information.
-    4. System displays detailed information page.
+    2. System displays the portfolio page with a list of current investments and a pie chart.
+    3. Investor clicks on a specific investment to view more detailed information.
+    4. System displays the detailed information page.
 - Alternative Scenario : No current investment.
 - Alternative Flow
     1. Investor navigate to the portfolio page.
-    2. System displays no current investment
+    2. System displays a message indicating no current investments.
 
 ***
 
