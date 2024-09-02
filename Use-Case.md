@@ -2,18 +2,22 @@
 ### Use Case ID : B2D_001
 - Use case name : Business Browsing 
 - Actor : Investor
-- Main Scenario :Investor can browse through businesses.
+- Main Scenario : Investor can browse through businesses.
 - Basic Flow
     1. Investor navigate to search page.
     2. System displays the search page.
-    3. Investor search and filter the businesses.
-    4. System displays matched businesses.
+    3. Investor inputs search criteria or filters.
+    4. System process the search and filters.
+    5. System displays matched businesses.
+    6. Investor browses the list of business.
 - Alternative Scenario : No matched businesses.
 - Alternative Flow
     1. Investor navigate to search page.
     2. System displays the search page.
-    3. Investor search and filter the businesses.
-    1. System displays no business matched.
+    3. Investor inputs search criteria or filters.
+    4. System displays a message indicating no matched businesses.
+    5. Investor adjust search criteria or filters.
+    6. System repeats the search and displays result.
 
 ***
 
