@@ -1,2 +1,2 @@
 # Use Case Diagram
-<img width="299" alt="Use Case Diagram" src="https://github.com/user-attachments/assets/f589a47c-6670-4eed-a078-10485d7b792a">
+<img width="638" alt="ภาพถ่ายหน้าจอ 2567-09-03 เวลา 22 15 38" src="https://github.com/user-attachments/assets/ecaa6530-8545-48f4-b31c-4f34f36d5a9c">
