@@ -1,5 +1,23 @@
-# Use Case 
+# Use Case
 ### Use Case ID : B2D_001
+- Use case name : Investor or Business Owner login to application.
+- Actor : Admin
+- Main Scenario : Investor or Business Owner success to login.
+- Basic Flow
+    1. Investor or business owner navigate to login page.
+    2. System display login page and form.
+    3. Investor or business owner fills out the form with correct email and password.
+    4. System validate the form.
+    5. System redirect to home page.
+- Alternative Scenario : Investor or Business Owner failed to login.
+- Alternative Flow
+    1. Investor or business owner navigate to login page.
+    2. System display login page and form.
+    3. Investor or business owner fills out the form with incorrect email or password.
+    4. System validate the form.
+    5. System notifies the investor or business owner about incorrect information.
+
+### Use Case ID : B2D_002
 - Use case name : Business Browsing 
 - Actor : Investor
 - Main Scenario : Investor can browse through businesses.
@@ -21,7 +39,7 @@
 
 ***
 
-### Use Case ID : B2D_002
+### Use Case ID : B2D_003
 - Use case name : View Business Details 
 - Actor : Investor
 - Main Scenario : Investor can view the details of a business.
@@ -40,7 +58,7 @@
     
 *** 
 
-### Use Case ID : B2D_003
+### Use Case ID : B2D_004
 - Use case name : Invest in a business
 - Actor : Investor
 - Main Scenario : Investor can invest in a business.
@@ -76,7 +94,7 @@
 
 *** 
 
-### Use Case ID : B2D_004
+### Use Case ID : B2D_005
 - Use case name : View Portfolio
 - Actor : Investor
 - Main Scenario : Investor can view their investment portfolio.
@@ -92,7 +110,7 @@
 
 ***
 
-### Use Case ID : B2D_005
+### Use Case ID : B2D_006
 - Use case name : Update Profile
 - Actor : Investor
 - Main Scenario : The investor can edit their own profile.
@@ -112,7 +130,7 @@
 
 ***
 
-### Use Case ID : B2D_006
+### Use Case ID : B2D_007
 - Use case name : Create Business Detail
 - Actor : Business Owner
 - Main Scenario : Business Owner create a business detail.
@@ -132,7 +150,7 @@
 
 ***
 
-### Use Case ID : B2D_007
+### Use Case ID : B2D_008
 - Use case name : Track Funding Progress.
 - Actor : Business Owner
 - Main Scenario : The business owner can track their funding progress.
@@ -148,7 +166,7 @@
 
 ***
 
-### Use Case ID : B2D_008
+### Use Case ID : B2D_009
 - Use case name : Admin approve or reject  Sign-up Request.
 - Actor : Admin
 - Main Scenario : Admin approves or reject signup request
@@ -165,7 +183,7 @@
 
 ***
 
-### Use Case ID : B2D_009
+### Use Case ID : B2D_010
 - Use case name : Admin approve or reject Investment request.
 - Actor : Admin
 - Main Scenario : Admin approves or reject signup request
