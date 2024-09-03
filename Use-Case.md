@@ -149,12 +149,12 @@
 ***
 
 ### Use Case ID : B2D_008
-- Use case name : Admin approve Sign-up Request.
+- Use case name : Admin approve or reject  Sign-up Request.
 - Actor : Admin
-- Main Scenario : Admin approves signup request
+- Main Scenario : Admin approves or reject signup request
 - Basic Flow
     1. Admin navigate to admin dashboard page.
-    2. System display admin dashboard page and list of pending request.
+    2. System display admin dashboard page and list of sign up pending request.
     3. Admin review pending request.
     4. Admin check the document and background information.
     5. Admin approves or rejects signup requests.
@@ -164,3 +164,18 @@
     2. System display no pending request.
 
 ***
+
+### Use Case ID : B2D_009
+- Use case name : Admin approve or reject Investment request.
+- Actor : Admin
+- Main Scenario : Admin approves or reject signup request
+- Basic Flow
+    1. Admin navigate to admin dashboard page.
+    2. System display admin dashboard page and list of investment pending request.
+    3. Admin review pending request.
+    4. Admin check the document and background information.
+    5. Admin approves or rejects investment request.
+- Alternative Scenario : No pending request.
+- Alternative Flow
+    1. Admin navigate to admin dashboard page.
+    2. System display no pending request.
