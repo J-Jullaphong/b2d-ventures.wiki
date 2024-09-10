@@ -1,5 +1,42 @@
 # Use Case
 ### Use Case ID : B2D_001
+- Use case name : Investor request sign up.
+- Actor : Investor
+- Main Scenario : Investor successful request sign up.
+- Basic Flow
+    1. Investor navigate to sign up page.
+    2. System display sign up page and form.
+    3. Investor fills out the form including first name, last name, email, phone number, password and financial statement.
+    4. Investor submit the form.
+    5. System notifies the investor that request sing up is successful.
+- Alternative Scenario : Investor unsuccessful request sign up.
+- Alternative Flow
+    1. Investor navigate to sign up page.
+    2. System display sign up page and form.
+    3. Investor fills out the form with incorrect information.
+    4. System indicate that investor enter incorrect information and can't submit the form.
+***
+
+### Use Case ID : B2D_002
+- Use case name : Business Owner request sign up.
+- Actor : Business Owner
+- Main Scenario : Business Owner successful request sign up.
+- Basic Flow
+    1. Business Owner navigate to sign up page.
+    2. System display sign up page and form.
+    3. Business Owner fills out the form including name, email, phone number, password, business registration certificate, tax identification number, proof of address, financial statements, ownership documents, director identification, licenses and permits and bank account details.
+    4. Business Owner submit the form.
+    5. System notifies the business owner that request sing up is successful.
+- Alternative Scenario : Business owner unsuccessful request sign up.
+- Alternative Flow
+    1. Business Owner navigate to sign up page.
+    2. System display sign up page and form.
+    3. Business Owner fills out the form with incorrect information.
+    4. System indicate that business owner enter incorrect information and can't submit the form.
+
+***
+
+### Use Case ID : B2D_003
 - Use case name : Investor or Business Owner login to application.
 - Actor : Admin
 - Main Scenario : Investor or Business Owner success to login.
@@ -17,7 +54,7 @@
     4. System validate the form.
     5. System notifies the investor or business owner about incorrect information.
 
-### Use Case ID : B2D_002
+### Use Case ID : B2D_004
 - Use case name : Business Browsing 
 - Actor : Investor
 - Main Scenario : Investor can browse through businesses.
@@ -39,7 +76,7 @@
 
 ***
 
-### Use Case ID : B2D_003
+### Use Case ID : B2D_005
 - Use case name : View Business Details 
 - Actor : Investor
 - Main Scenario : Investor can view the details of a business.
@@ -58,7 +95,7 @@
     
 *** 
 
-### Use Case ID : B2D_004
+### Use Case ID : B2D_006
 - Use case name : Invest in a business
 - Actor : Investor
 - Main Scenario : Investor can invest in a business.
@@ -94,7 +131,7 @@
 
 *** 
 
-### Use Case ID : B2D_005
+### Use Case ID : B2D_007
 - Use case name : Create Business Detail
 - Actor : Business Owner
 - Main Scenario : Business Owner create a business detail.
@@ -114,7 +151,7 @@
 
 *** 
 
-### Use Case ID : B2D_006
+### Use Case ID : B2D_008
 - Use case name : View Portfolio
 - Actor : Investor
 - Main Scenario : Investor can view their investment portfolio.
@@ -130,7 +167,7 @@
 
 ***
 
-### Use Case ID : B2D_007
+### Use Case ID : B2D_009
 - Use case name : Track Funding Progress.
 - Actor : Business Owner
 - Main Scenario : The business owner can track their funding progress.
@@ -146,7 +183,7 @@
 
 ***
 
-### Use Case ID : B2D_008
+### Use Case ID : B2D_010
 - Use case name : Admin approve or reject  Sign-up Request.
 - Actor : Admin
 - Main Scenario : Admin approves or reject signup request
@@ -163,7 +200,7 @@
 
 ***
 
-### Use Case ID : B2D_009
+### Use Case ID : B2D_011
 - Use case name : Admin approve or reject Investment request.
 - Actor : Admin
 - Main Scenario : Admin approves or reject signup request
