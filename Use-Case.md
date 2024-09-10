@@ -95,6 +95,26 @@
 *** 
 
 ### Use Case ID : B2D_005
+- Use case name : Create Business Detail
+- Actor : Business Owner
+- Main Scenario : Business Owner create a business detail.
+- Basic Flow
+    1. Business Owner navigate to create business detail page.
+    2. System displays a create business detail page and form to enter comprehensive business information.
+    3. Business Owner fills out the form including business name, business description, business category, business image, business video, pitching and team member.
+    4. Business Owner submits the complete business detail.
+    5. System publishes the business details on the platform.
+    6. System notifies business owner about the successful publication.
+- Alternative Scenario : Business Owner submit incomplete or incorrect detail.
+- Alternative Flow
+    1. Business Owner navigate to create business detail page.
+    2. System displays a create business detail page and form to enter comprehensive business information.
+    3. Business Owner fills out incomplete or incorrect information.
+    4. System notifies business owner about the issues that need correction
+
+*** 
+
+### Use Case ID : B2D_006
 - Use case name : View Portfolio
 - Actor : Investor
 - Main Scenario : Investor can view their investment portfolio.
@@ -110,47 +130,7 @@
 
 ***
 
-### Use Case ID : B2D_006
-- Use case name : Update Profile
-- Actor : Investor
-- Main Scenario : The investor can edit their own profile.
-- Basic Flow
-    1. Investor navigate to the profile page.
-    2. Investor select to edit profile.
-    3. System displays edit profile page.
-    4. Investor select save.
-    5. System save investor details and displays profile page.
-- Alternative Scenario : The investor decided to cancel their edit.
-- Alternative Flow
-    1. Investor navigate to the profile page.
-    2. Investor select to edit profile.
-    3. System displays edit profile page.
-    4. Investor select return.
-    5. System displays profile page.
-
-***
-
 ### Use Case ID : B2D_007
-- Use case name : Create Business Detail
-- Actor : Business Owner
-- Main Scenario : Business Owner create a business detail.
-- Basic Flow
-    1. Business Owner navigate to create business detail page.
-    2. System displays a create business detail page and form to enter comprehensive business information.
-    3. Business Owner fills out the form and uploads any document or image.
-    4. Business Owner submits the complete business detail.
-    5. System publishes the business details on the platform.
-    6. System notifies business owner about the successful publication.
-- Alternative Scenario : Business Owner submit incomplete or incorrect detail.
-- Alternative Flow
-    1. Business Owner navigate to create business detail page.
-    2. System displays a create business detail page and form to enter comprehensive business information.
-    3. Business Owner fills out incomplete or incorrect information.
-    4. System notifies business owner about the issues that need correction
-
-***
-
-### Use Case ID : B2D_008
 - Use case name : Track Funding Progress.
 - Actor : Business Owner
 - Main Scenario : The business owner can track their funding progress.
@@ -166,7 +146,7 @@
 
 ***
 
-### Use Case ID : B2D_009
+### Use Case ID : B2D_008
 - Use case name : Admin approve or reject  Sign-up Request.
 - Actor : Admin
 - Main Scenario : Admin approves or reject signup request
@@ -183,7 +163,7 @@
 
 ***
 
-### Use Case ID : B2D_010
+### Use Case ID : B2D_009
 - Use case name : Admin approve or reject Investment request.
 - Actor : Admin
 - Main Scenario : Admin approves or reject signup request
