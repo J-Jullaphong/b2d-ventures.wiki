@@ -1,3 +1,3 @@
 # Use Case Diagram
 
-<img width="652" alt="ภาพถ่ายหน้าจอ 2567-09-11 เวลา 10 28 49" src="https://github.com/user-attachments/assets/2e26d62b-d1b6-42aa-9cf8-6b77ec69227d">
+<img width="392" alt="ภาพถ่ายหน้าจอ 2567-09-17 เวลา 21 12 10" src="https://github.com/user-attachments/assets/c914538f-ef8f-4ac3-8806-b5658683ca36">
