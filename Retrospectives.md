@@ -18,13 +18,13 @@ Attendees: Jullaphong, Pichayanon, Kanisorn
 Attendees: Jullaphong, Pichayanon, Kanisorn
 
 ### What went right?
--
+- **Ahead of Schedule**: We successfully completed all tasks ahead of the deadline.
 
 ### What went wrong?
--
+- **None Notable Error**: In this iteration, we faced little to no errors or obstacles.
 
 ### What to improve?
--
+- **Maintaining Smooth Workflow**: After such an exceptional iteration, we can focus on fine-tuning our processes to maintain or further enhance the current workflow.
 
 #
 
