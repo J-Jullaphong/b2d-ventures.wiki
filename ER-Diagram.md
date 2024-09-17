@@ -15,7 +15,10 @@
 `Business` Represents a company that is looking for investment. 
 > It records the company's name, a description of what it does, the category it belongs to, who founded it, when it was founded, its financial worth, how much money it makes, and how many people work there.
 
+`Category` Represents a category of business.
+
 ## Relationship
 * An investor can make many different investments.
 * Each investment is linked to a specific fundraising campaign.
 * Each fundraising campaign is connected to one specific business but can involve multiple different investments from various investors.
+* Each business has only one category.
