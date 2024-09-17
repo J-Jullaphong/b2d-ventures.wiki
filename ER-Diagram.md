@@ -1,5 +1,6 @@
 # ER Diagram
-<img width="798" alt="ER-Diagram" src="https://github.com/user-attachments/assets/7708494b-6e91-40c4-bbf9-a8e50927b010">
+<img width="717" alt="ภาพถ่ายหน้าจอ 2567-09-17 เวลา 21 16 27" src="https://github.com/user-attachments/assets/51cb77f7-41d8-41f6-9dfb-8391e216e540">
+
 
 ## Explanation
 `Investor` Represents someone who wants to invest money.
