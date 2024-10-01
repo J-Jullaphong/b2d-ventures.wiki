@@ -32,13 +32,13 @@ Attendees: Jullaphong, Pichayanon, Kanisorn
 Attendees: Jullaphong, Pichayanon, Kanisorn
 
 ### What went right?
--
+- **All Tasks Completed on Time**: Despite challenges, all tasks for this iteration were completed as expected and delivered within the sprint timeline.
 
 ### What went wrong?
--
+- **Midterm Exam Impact**: The midterm examination week caused slight delays in task progress. We underestimated the impact of exams on our availability and work pace.
 
 ### What to improve?
--
+- **Improved Task Scheduling**: The scheduling during exam week was less accurate due to an underestimation of time and workload management. By factoring in potential external risks, such as exams, we can improve our planning and avoid disruptions to the workflow.
 
 #
 
