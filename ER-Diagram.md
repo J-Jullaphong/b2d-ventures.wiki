@@ -1,5 +1,5 @@
 # ER Diagram
-<img width="717" alt="ภาพถ่ายหน้าจอ 2567-09-17 เวลา 21 16 27" src="https://github.com/user-attachments/assets/51cb77f7-41d8-41f6-9dfb-8391e216e540">
+<img width="1115" alt="ภาพถ่ายหน้าจอ 2567-10-09 เวลา 10 06 00" src="https://github.com/user-attachments/assets/aba4f3e4-0ed3-4b4d-ad20-d127e0fa3101">
 
 
 ## Explanation
