@@ -56,14 +56,14 @@ Attendees: Jullaphong, Pichayanon, Kanisorn
 
 #
 
-## Iteration 5 ( 29 Oct 2024 )
+## Iteration 5 ( 27 Nov 2024 )
 Attendees: Jullaphong, Pichayanon, Kanisorn
 
 ### What went right?
--
+- **All Tasks Completed on Time**: Despite challenges, all tasks for this iteration were completed as expected. 
 
 ### What went wrong?
--
+- **Changes in Requirements**: Changes in requirements caused an impact on task scheduling in this iteration.
 
 ### What to improve?
--
+- **Be Prepared for Unexpected Situation**: We need to be more prepared for any unexpected situations that can impact our task scheduling and workload.
