@@ -93,7 +93,7 @@
 **Main Scenario:**  
 1. Investor navigates to the signup page.  
 2. System displays the signup page and form.  
-3. Investor completes the form, providing first name, last name, email, phone number, password, and financial statement.  
+3. Investor completes the form, providing first name, last name, email, phone number, password.  
 4. Investor submits the form.  
 5. System confirms the successful submission of the signup request.
 
